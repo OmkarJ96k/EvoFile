@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "patchName": "BRUTAL Patch",
+  "fileName": "1.lua",
+  "fileNameUpdate": "BRUTAL Updated Patch v1.0",
+  "downloadURL": "https://raw.githubusercontent.com/OmkarJ96k/EvoFile/main/BGMI-AIR/1.lua",
+  "targetBundleID": "com.krafton.bgmilite",
+  "targetPath": "Documents/@1/"
+}
