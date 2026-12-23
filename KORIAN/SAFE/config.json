@@ -1,9 +1,1 @@
-{
-  "version": "1.0",
-  "patchName": "SAFE Patch",
-  "fileName": "1.lua",
-  "fileNameUpdate": "SAFE Updated Patch v1.0",
-  "downloadURL": "https://raw.githubusercontent.com/OmkarJ96k/EvoFile/main/KORIAN/1.lua",
-  "targetBundleID": "com.pubg.krmobile",
-  "targetPath": "Documents/@1/"
-}
+{"version":"1.0","patchName":"SAFE Patch","fileName":"SAFE_game_patch_4.5.0.21405.pak","fileNameUpdate":"SAFE Updated Patch v1.0","downloadURL":"https://raw.githubusercontent.com/OmkarJ96k/EvoFile/main/KORIAN/SAFE/SAFE_game_patch_4.5.0.21405.pak","targetBundleID":"com.pubg.krmobile","targetPath":"Documents/ShadowTrackerExtra/Saved/Paks/Kalua_kalu/Kalua_kalu/"}
