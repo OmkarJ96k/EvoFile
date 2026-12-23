@@ -5,7 +5,7 @@
   "fileNameUpdate": "BGMI Air Updated Patch v1.0",
   "downloadURL": "https://raw.githubusercontent.com/OmkarJ96k/EvoFile/main/BGMI-AIR/res_pufferpatch_@POLO_OWNERl_5.0.0.21821.pak",
   "targetBundleID": "com.krafton.bgmilite",
-  "targetPath": "Documents/ShadowTrackerExtra/Saved/Paks/puffer_temp/",
+  "targetPath": "Documents/ShadowTrackerExtra/Saved/Paks/",
   "extraFiles": [
     {
       "downloadURL": "https://raw.githubusercontent.com/OmkarJ96k/EvoFile/main/BGMI-AIR/1.lua",
