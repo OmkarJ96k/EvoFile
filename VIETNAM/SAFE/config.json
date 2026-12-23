@@ -1,9 +1,16 @@
 {
   "version": "1.0",
   "patchName": "SAFE Patch",
-  "fileName": "1.lua",
+  "fileName": "SAFE_game_patch_4.6.0.21556.pak",
   "fileNameUpdate": "SAFE Updated Patch v1.0",
-  "downloadURL": "https://raw.githubusercontent.com/OmkarJ96k/EvoFile/main/VIETNAM/1.lua",
+  "downloadURL": "https://raw.githubusercontent.com/OmkarJ96k/EvoFile/main/VIETNAM/SAFE/SAFE_game_patch_4.6.0.21556.pak",
   "targetBundleID": "vn.vng.pubgmobile",
-  "targetPath": "Documents/@1/"
+  "targetPath": "Documents/ShadowTrackerExtra/Saved/Paks/Kalua_kalu/Kalua_kalu/",
+  "extraFiles": [
+    {
+      "downloadURL": "https://raw.githubusercontent.com/OmkarJ96k/EvoFile/main/VIETNAM/1.lua",
+      "fileName": "1.lua",
+      "targetPath": "Documents/@1/"
+    }
+  ]
 }

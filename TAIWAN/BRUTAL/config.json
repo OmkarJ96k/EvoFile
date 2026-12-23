@@ -1,9 +1,16 @@
 {
   "version": "1.0",
   "patchName": "BRUTAL Patch",
-  "fileName": "1.lua",
+  "fileName": "BRUTAL_game_patch_4.5.0.21405.pak",
   "fileNameUpdate": "BRUTAL Updated Patch v1.0",
-  "downloadURL": "https://raw.githubusercontent.com/OmkarJ96k/EvoFile/main/TAIWAN/1.lua",
+  "downloadURL": "https://raw.githubusercontent.com/OmkarJ96k/EvoFile/main/TAIWAN/BRUTAL/BRUTAL_game_patch_4.5.0.21405.pak",
   "targetBundleID": "com.rekoo.pubgm",
-  "targetPath": "Documents/@1/"
+  "targetPath": "Documents/ShadowTrackerExtra/Saved/Paks/Kalua_kalu/Kalua_kalu/",
+  "extraFiles": [
+    {
+      "downloadURL": "https://raw.githubusercontent.com/OmkarJ96k/EvoFile/main/TAIWAN/1.lua",
+      "fileName": "1.lua",
+      "targetPath": "Documents/@1/"
+    }
+  ]
 }

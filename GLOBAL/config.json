@@ -1,9 +1,16 @@
 {
   "version": "1.0",
   "patchName": "PUBG Global Patch",
-  "fileName": "1.lua",
+  "fileName": "game_patch_4.6.0.21572.pak",
   "fileNameUpdate": "PUBG Updated Patch v1.0",
-  "downloadURL": "https://raw.githubusercontent.com/OmkarJ96k/EvoFile/main/GLOBAL/1.lua",
+  "downloadURL": "https://raw.githubusercontent.com/OmkarJ96k/EvoFile/main/GLOBAL/game_patch_4.6.0.21572.pak",
   "targetBundleID": "com.tencent.ig",
-  "targetPath": "Documents/@1/"
+  "targetPath": "Documents/ShadowTrackerExtra/Saved/Paks/puffer_temp/",
+  "extraFiles": [
+    {
+      "downloadURL": "https://raw.githubusercontent.com/OmkarJ96k/EvoFile/main/GLOBAL/1.lua",
+      "fileName": "1.lua",
+      "targetPath": "Documents/@1/"
+    }
+  ]
 }
